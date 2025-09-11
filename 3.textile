@@ -44,5 +44,5 @@ border, cellpadding, cellspacing, align, valign, colspan, rowspan.
 
 🔹 Қосымша шарттар
 Әр беттен меню арқылы басқа бетке көшу мүмкіндігі болсын.
-Кем дегенде бір дәйексөз (<blockquote> немесе <q>).
+Кем дегенде бір дәйексөз (<blockquote немесе <q).
 Бір-екі сурет қосыңыз.
