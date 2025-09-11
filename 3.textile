@@ -23,8 +23,7 @@ HTML және CSS қолданып толық шағын сайт құру.
 border, cellpadding, cellspacing, align, valign, colspan, rowspan.
 
 Оқушылар беті (students.html)
-Оқушылардың хоббиі мен жетістіктері тізім түрінде (<ul>, <ol>).
-Бір-екі формула қосыңыз (H<sub>2</sub>O, x<sup>2</sup>).
+Оқушылардың хоббиі мен жетістіктері тізім түрінде (<ul, <ol).
 
 Байланыс беті (contact.html)
 Форма:
